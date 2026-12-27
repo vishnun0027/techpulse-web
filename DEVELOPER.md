@@ -28,7 +28,7 @@ When a new user signs up via Supabase Auth, a SQL trigger (`on_auth_user_created
 
 ## 3. Database Schema
 
-Core tables defined in [supabase_schema.sql](file:///home/vishnu/worklab/techpulse-web/supabase_schema.sql):
+Core tables defined in [supabase_schema.sql](supabase_schema.sql):
 
 | Table | Description |
 |---|---|
@@ -42,7 +42,7 @@ Core tables defined in [supabase_schema.sql](file:///home/vishnu/worklab/techpul
 
 ## 4. Design System (Universal Utility Classes)
 
-The UI uses a custom **Glassmorphism** design system defined in [index.css](file:///home/vishnu/worklab/techpulse-web/src/index.css). Always use these utility classes instead of inline styles for consistency.
+The UI uses a custom **Glassmorphism** design system defined in [index.css](src/index.css). Always use these utility classes instead of inline styles for consistency.
 
 ### Primary Classes
 - `.glass-panel`: Standard container with translucent background, backdrop-blur, and border.
@@ -59,7 +59,7 @@ The UI uses a custom **Glassmorphism** design system defined in [index.css](file
 
 ## 5. Administrative Oversight
 
-The Admin Dashboard ([AdminView.jsx](file:///home/vishnu/worklab/techpulse-web/src/components/AdminView.jsx)) provides global oversight by bypassing tenant-level RLS.
+The Admin Dashboard ([AdminView.jsx](src/components/AdminView.jsx)) provides global oversight by bypassing tenant-level RLS.
 
 ### Privileged Access
 - Standard users are restricted to their own data via RLS.

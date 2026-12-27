@@ -116,4 +116,4 @@ Instead of Azure Static Web Apps, you would use **Nginx** as a Gateway.
 
 ---
 
-**Study Recommendation**: To truly understand the "Full Picture," look at how [redis_client.py](file:///home/vishnu/worklab/techpulse-ai/src/shared/redis_client.py) uses **Streams**. This is the most complex part of the system and handles the "hand-off" between your discovery and your intelligence.
+**Study Recommendation**: To truly understand the "Full Picture," look at how `src/shared/redis_client.py` (in the TechPulse backend) uses **Streams**. This is the most complex part of the system and handles the "hand-off" between your discovery and your intelligence.
