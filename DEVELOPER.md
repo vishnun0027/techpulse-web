@@ -75,7 +75,6 @@ Required variables in your `.env` file:
 ```env
 VITE_SUPABASE_URL=your_project_url
 VITE_SUPABASE_ANON_KEY=your_anon_public_key
-VITE_SUPABASE_SERVICE_ROLE_KEY=your_service_role_key (ADMIN ONLY)
 VITE_ADMIN_EMAIL=your_email@domain.com
 ```
 
